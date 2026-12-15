@@ -22,7 +22,7 @@
 
 <h3><img src="assets/icons/snug.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/zephyr4123/snug">Snug</a></h3>
 
-<img src="assets/icons/rocket.svg" width="16" height="16" align="absmiddle" alt=""> **1K stars in 6 days**
+<img src="assets/icons/rocket.svg" width="16" height="16" align="absmiddle" alt=""> **1K stars in 6 days · 2K in 32 days**
 
 [![stars](https://img.shields.io/github/stars/zephyr4123/snug?style=flat-square&logo=github&logoColor=white&label=stars&color=EAB308)](https://github.com/zephyr4123/snug/stargazers)
 [![forks](https://img.shields.io/github/forks/zephyr4123/snug?style=flat-square&logo=github&logoColor=white&label=forks&color=8B5CF6)](https://github.com/zephyr4123/snug/forks)
