@@ -29,7 +29,7 @@
 [![downloads](https://img.shields.io/badge/downloads-8.1K%2B-10B981?style=flat-square)](https://github.com/zephyr4123/snug/releases/latest)
 
 **Your Mac, native on any device.**<br>
-Mac menu-bar app · built for UU Remote
+Mac menu-bar app · remote desktop companion
 
 - **Phone & tablet** · touch-native
 - **Computer** · no black bars
