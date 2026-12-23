@@ -6,8 +6,8 @@
 <img src="assets/icons/globe.svg" width="18" height="18" align="absmiddle" alt=""> **[Portfolio](https://monograph.zephyrxiang.com)** — my software and films, in one place
 
 [![total stars](https://img.shields.io/github/stars/zephyr4123?affiliations=OWNER&style=flat-square&logo=github&logoColor=white&label=total%20stars&color=EAB308)](https://github.com/zephyr4123?tab=repositories&sort=stargazers)
-![app downloads](https://img.shields.io/badge/app_downloads-9.1K%2B-10B981?style=flat-square)
-![film views](https://img.shields.io/badge/film_views-204K%2B-F59E0B?style=flat-square)
+![app downloads](https://img.shields.io/badge/app_downloads-9.4K%2B-10B981?style=flat-square)
+![film views](https://img.shields.io/badge/film_views-220K%2B-F59E0B?style=flat-square)
 
 > <img src="assets/icons/telescope.svg" width="18" height="18" align="absmiddle" alt=""> **Currently** — multi-agent orchestration methodology · end-to-end iOS products
 
@@ -80,7 +80,7 @@ Free & open source · Mac & Windows apps
 <h3><img src="assets/icons/kineto.svg" width="20" height="20" align="absmiddle" alt=""> <a href="https://github.com/zephyr4123/kineto">Kineto</a></h3>
 
 [![daily driver](https://img.shields.io/badge/daily_driver-all_my_promo_films-E4405F?style=flat-square)](https://github.com/zephyr4123/kineto)
-[![views](https://img.shields.io/badge/films-204K%2B_views-F59E0B?style=flat-square)](https://github.com/zephyr4123/kineto)
+[![views](https://img.shields.io/badge/films-220K%2B_views-F59E0B?style=flat-square)](https://github.com/zephyr4123/kineto)
 [![release](https://img.shields.io/github/v/release/zephyr4123/kineto?style=flat-square&color=0B84F3)](https://github.com/zephyr4123/kineto/releases)
 
 **Prompt, don't edit.**<br>
