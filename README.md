@@ -28,7 +28,7 @@
 
 [![stars](https://img.shields.io/github/stars/zephyr4123/snug?style=flat-square&logo=github&logoColor=white&label=stars&color=EAB308)](https://github.com/zephyr4123/snug/stargazers)
 [![forks](https://img.shields.io/github/forks/zephyr4123/snug?style=flat-square&logo=github&logoColor=white&label=forks&color=8B5CF6)](https://github.com/zephyr4123/snug/forks)
-[![downloads](https://img.shields.io/badge/downloads-8.1K%2B-10B981?style=flat-square)](https://github.com/zephyr4123/snug/releases/latest)
+[![downloads](https://img.shields.io/badge/downloads-8.4K%2B-10B981?style=flat-square)](https://github.com/zephyr4123/snug/releases/latest)
 
 **Your Mac, native on any device.**<br>
 Mac menu-bar app · remote desktop companion
@@ -57,7 +57,7 @@ Mac menu-bar app · remote desktop companion
 
 [![stars](https://img.shields.io/github/stars/zephyr4123/speakmore?style=flat-square&logo=github&logoColor=white&label=stars&color=EAB308)](https://github.com/zephyr4123/speakmore/stargazers)
 [![forks](https://img.shields.io/github/forks/zephyr4123/speakmore?style=flat-square&logo=github&logoColor=white&label=forks&color=8B5CF6)](https://github.com/zephyr4123/speakmore/forks)
-[![downloads](https://img.shields.io/badge/downloads-990%2B-10B981?style=flat-square)](https://speakmore.zephyrxiang.com)
+[![downloads](https://img.shields.io/badge/downloads-1K%2B-10B981?style=flat-square)](https://speakmore.zephyrxiang.com)
 
 **Speak it written. Select to translate.**<br>
 Free & open source · Mac & Windows apps
