@@ -47,9 +47,9 @@ Mac menu-bar app · remote desktop companion
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://speakmore.zephyrxiang.com"><img src="assets/speakmore-showcase.webp" width="100%" alt="SpeakMore website, with the Mac app and a selection-translation card in front"></a>
+<a href="https://speakmore.zephyrxiang.com"><img src="assets/speakmore-showcase.webp" width="100%" alt="Speakmore website, with the Mac app and a selection-translation card in front"></a>
 
-<h3><img src="assets/icons/speakmore.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/zephyr4123/speakmore">SpeakMore</a></h3>
+<h3><img src="assets/icons/speakmore.svg" width="22" height="22" align="absmiddle" alt=""> <a href="https://github.com/zephyr4123/speakmore">Speakmore</a></h3>
 
 <img src="assets/icons/globe.svg" width="16" height="16" align="absmiddle" alt=""> **[speakmore.zephyrxiang.com](https://speakmore.zephyrxiang.com)**
 
@@ -70,12 +70,12 @@ Free & open source · Mac & Windows apps
 
 <a href="https://kineto.zephyrxiang.com/renders/snug-promo/snug-promo-787c68f0e912.mp4"><img src="assets/film-snug-launch.jpg" width="49%" alt="Snug launch film"></a>
 <a href="https://kineto.zephyrxiang.com/renders/snug-demo/snug-demo-3cfe9fe1f2ea.mp4"><img src="assets/film-snug-demo.jpg" width="49%" alt="Snug live-demo film"></a>
-<a href="https://kineto.zephyrxiang.com/renders/speakmore-promo/speakmore-promo-d1ef58b88f15.mp4"><img src="assets/film-speakmore-launch.jpg" width="49%" alt="SpeakMore launch film"></a>
-<a href="https://kineto.zephyrxiang.com/renders/speakmore-promo-3/speakmore-promo-3-abbea0ee35ef.mp4"><img src="assets/film-speakmore-0-17.jpg" width="49%" alt="SpeakMore 0.17 film"></a>
-<a href="https://kineto.zephyrxiang.com/renders/speakmore-promo-4/speakmore-promo-4-d01b3f70f5d2.mp4"><img src="assets/film-speakmore-one-month.jpg" width="49%" alt="SpeakMore one-month film"></a>
-<a href="https://kineto.zephyrxiang.com/renders/kineto-promo/kineto-promo-714bded14437.mp4"><img src="assets/film-kineto-launch.jpg" width="49%" alt="kineto launch film"></a>
+<a href="https://kineto.zephyrxiang.com/renders/speakmore-promo/speakmore-promo-d1ef58b88f15.mp4"><img src="assets/film-speakmore-launch.jpg" width="49%" alt="Speakmore launch film"></a>
+<a href="https://kineto.zephyrxiang.com/renders/speakmore-promo-3/speakmore-promo-3-abbea0ee35ef.mp4"><img src="assets/film-speakmore-0-17.jpg" width="49%" alt="Speakmore 0.17 film"></a>
+<a href="https://kineto.zephyrxiang.com/renders/speakmore-promo-4/speakmore-promo-4-d01b3f70f5d2.mp4"><img src="assets/film-speakmore-one-month.jpg" width="49%" alt="Speakmore one-month film"></a>
+<a href="https://kineto.zephyrxiang.com/renders/kineto-promo/kineto-promo-714bded14437.mp4"><img src="assets/film-kineto-launch.jpg" width="49%" alt="Kineto launch film"></a>
 
-<h3><img src="assets/icons/clapperboard.svg" width="20" height="20" align="absmiddle" alt=""> <a href="https://github.com/zephyr4123/kineto">kineto</a></h3>
+<h3><img src="assets/icons/kineto.svg" width="20" height="20" align="absmiddle" alt=""> <a href="https://github.com/zephyr4123/kineto">Kineto</a></h3>
 
 [![daily driver](https://img.shields.io/badge/daily_driver-all_my_promo_films-E4405F?style=flat-square)](https://github.com/zephyr4123/kineto)
 [![views](https://img.shields.io/badge/films-204K%2B_views-F59E0B?style=flat-square)](https://github.com/zephyr4123/kineto)
