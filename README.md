@@ -3,6 +3,8 @@
 **Agent memory researcher & builder** — MS student at Tianjin University.<br>
 **AI-era productivity tools** — built for my own daily use.
 
+<img src="assets/icons/globe.svg" width="18" height="18" align="absmiddle" alt=""> **[Portfolio](https://monograph.zephyrxiang.com)** — my software and films, in one place
+
 [![total stars](https://img.shields.io/github/stars/zephyr4123?affiliations=OWNER&style=flat-square&logo=github&logoColor=white&label=total%20stars&color=EAB308)](https://github.com/zephyr4123?tab=repositories&sort=stargazers)
 ![app downloads](https://img.shields.io/badge/app_downloads-9.1K%2B-10B981?style=flat-square)
 ![film views](https://img.shields.io/badge/film_views-204K%2B-F59E0B?style=flat-square)
