@@ -6,7 +6,7 @@
 <img src="assets/icons/globe.svg" width="18" height="18" align="absmiddle" alt=""> **[Portfolio](https://monograph.zephyrxiang.com)** — my software and films, in one place
 
 [![total stars](https://img.shields.io/github/stars/zephyr4123?affiliations=OWNER&style=flat-square&logo=github&logoColor=white&label=total%20stars&color=EAB308)](https://github.com/zephyr4123?tab=repositories&sort=stargazers)
-![app downloads](https://img.shields.io/badge/app_downloads-9.9K%2B-10B981?style=flat-square)
+![app downloads](https://img.shields.io/badge/app_downloads-10.3K%2B-10B981?style=flat-square)
 ![film views](https://img.shields.io/badge/film_views-220K%2B-F59E0B?style=flat-square)
 
 > <img src="assets/icons/telescope.svg" width="18" height="18" align="absmiddle" alt=""> **Currently** — multi-agent orchestration methodology · end-to-end iOS products
@@ -28,7 +28,7 @@
 
 [![stars](https://img.shields.io/github/stars/zephyr4123/snug?style=flat-square&logo=github&logoColor=white&label=stars&color=EAB308)](https://github.com/zephyr4123/snug/stargazers)
 [![forks](https://img.shields.io/github/forks/zephyr4123/snug?style=flat-square&logo=github&logoColor=white&label=forks&color=8B5CF6)](https://github.com/zephyr4123/snug/forks)
-[![downloads](https://img.shields.io/badge/downloads-8.9K%2B-10B981?style=flat-square)](https://github.com/zephyr4123/snug/releases/latest)
+[![downloads](https://img.shields.io/badge/downloads-9.3K%2B-10B981?style=flat-square)](https://github.com/zephyr4123/snug/releases/latest)
 
 **Your Mac, native on any device.**<br>
 Mac menu-bar app · remote desktop companion
